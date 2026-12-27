@@ -1,0 +1,191 @@
+﻿Application,Icon names,Category,Curated common 100
+Alacritty,Alacritty | alacritty,Piloto aprobado,
+Zen Browser,app.zen_browser.zen | zen-browser | zen,Piloto aprobado,yes
+Ark,ark | org.kde.ark,Piloto aprobado,
+AutoFirma,autofirma,Piloto aprobado,
+Bitwarden,bitwarden | com.bitwarden.desktop,Piloto aprobado,
+Btrfs Assistant,btrfs-assistant,Piloto aprobado,
+Cachy Update,cachy-update-blue,Piloto aprobado,
+Proton Mail,ch.protonmail.proton-mail | proton-mail,Piloto aprobado,
+ChatGPT,chatgpt | com.openai.ChatGPT,Piloto aprobado,
+DaVinci Resolve,com.blackmagicdesign.resolve | davinci-resolve,Piloto aprobado,
+Discord,com.discordapp.Discord | discord,Piloto aprobado,
+Jellyfin,com.github.iwalton3.jellyfin-media-player | jellyfin | jellyfinmediaplayer,Piloto aprobado,
+Video Downloader,com.github.unrud.VideoDownloader | video-downloader,Piloto aprobado,
+Easy Effects,com.github.wwmm.easyeffects | easyeffects,Piloto aprobado,
+Google Earth,com.google.EarthPro | google-earth-pro | google-earth,Piloto aprobado,
+Heroic Games,com.heroicgameslauncher.hgl | heroic,Piloto aprobado,
+Notion,com.notion.app.desktop.notion | notion,Piloto aprobado,
+OBS Studio,com.obsproject.Studio | obs-studio | obs,Piloto aprobado,yes
+Proton VPN,com.protonvpn.www | proton-vpn-logo | protonvpn,Piloto aprobado,
+Transmission,com.transmissionbt.Transmission-qt | transmission-gtk | transmission-qt | transmission,Piloto aprobado,
+Steam,com.valvesoftware.Steam | steam,Piloto aprobado,yes
+XnConvert,com.xnview.XnConvert | xnconvert,Piloto aprobado,
+Dolphin,dolphin | org.kde.dolphin,Piloto aprobado,yes
+Faugus,faugus-launcher | io.github.Faugus.faugus-launcher,Piloto aprobado,
+Firefox,firefox | org.mozilla.firefox,Piloto aprobado,yes
+GNOME Boxes,gnome-boxes | org.gnome.Boxes,Piloto aprobado,
+Goverlay,goverlay | io.github.benjamimgois.goverlay,Piloto aprobado,
+Gwenview,gwenview | org.kde.gwenview,Piloto aprobado,
+ImageFlow,imageflow | tech.digiroad.ImageFlow,Piloto aprobado,
+Oversteer,io.github.berarma.Oversteer | oversteer,Piloto aprobado,
+Solaar,io.github.pwr_solaar.solaar | solaar,Piloto aprobado,
+WiVRn,io.github.wivrn.wivrn | wivrn,Piloto aprobado,
+JDownloader,jdownloader | org.jdownloader.JDownloader,Piloto aprobado,
+Kate,kate | org.kde.kate,Piloto aprobado,
+KDE Connect,kdeconnect | org.kde.kdeconnect,Piloto aprobado,
+Kdenlive,kdenlive | org.kde.kdenlive,Piloto aprobado,
+Konsole,konsole | org.kde.konsole | utilities-terminal,Piloto aprobado,yes
+Krita,krita | org.kde.krita,Piloto aprobado,
+LibreOffice Base,libreoffice-base | org.libreoffice.LibreOffice.base,Piloto aprobado,
+LibreOffice Calc,libreoffice-calc | org.libreoffice.LibreOffice.calc,Piloto aprobado,
+LibreOffice Draw,libreoffice-draw | org.libreoffice.LibreOffice.draw,Piloto aprobado,
+LibreOffice Impress,libreoffice-impress | org.libreoffice.LibreOffice.impress,Piloto aprobado,
+LibreOffice Math,libreoffice-math | org.libreoffice.LibreOffice.math,Piloto aprobado,
+LibreOffice,libreoffice-startcenter | libreoffice | org.libreoffice.LibreOffice,Piloto aprobado,yes
+LibreOffice Writer,libreoffice-writer | org.libreoffice.LibreOffice.writer,Piloto aprobado,
+Lutris,lutris | net.lutris.Lutris,Piloto aprobado,
+OpenDeck,me.amankhanna.opendeck | opendeck,Piloto aprobado,
+ProtonUp-Qt,net.davidotek.pupgui2 | protonup-qt,Piloto aprobado,
+Okular,okular | org.kde.okular,Piloto aprobado,
+Spectacle,org.kde.spectacle | spectacle,Piloto aprobado,
+Preferencias del sistema,org.kde.systemsettings | preferences-system | systemsettings,Piloto aprobado,
+Parabolic,org.nickvision.tubeconverter | parabolic,Piloto aprobado,
+Telegram,org.telegram.desktop | telegram-desktop | telegram,Piloto aprobado,
+VLC,org.videolan.VLC | vlc,Piloto aprobado,yes
+PhotoPrism,photoprism,Piloto aprobado,
+GEOFRONT Folder Studio,geofront-app | io.geofront.FolderStudio.v100,GEOFRONT local,
+DaVinci Control Panels,davinci-resolve-panels-setup,GEOFRONT local,
+Qt Assistant,assistant | qtassistant,GEOFRONT local,
+Blackmagic RAW Player,blackmagicraw-player,GEOFRONT local,
+Blackmagic RAW Speed Test,blackmagicraw-speedtest,GEOFRONT local,
+btop++,btop,GEOFRONT local,
+CachyOS Hello,org.cachyos.hello | cachyos-hello,GEOFRONT local,
+CachyOS Package Installer,cachyos-pi,GEOFRONT local,
+Shelly,shelly | com.shellyorg.shelly,GEOFRONT local,
+CUPS,cups,GEOFRONT local,
+Qt Widgets Designer,designer | qt-designer,GEOFRONT local,
+OpenJDK 27,java27-openjdk,GEOFRONT local,
+OpenJDK 17,java17-openjdk,GEOFRONT local,
+Limine Snapper Restore,LimineSnapperSync,GEOFRONT local,
+Qt Linguist,linguist | qt-linguist,GEOFRONT local,
+Hardware Locality,hwloc,GEOFRONT local,
+Micro,micro,GEOFRONT local,
+mpv,mpv | io.mpv.Mpv,GEOFRONT local,
+CachyOS Kernel Manager,org.cachyos.KernelManager,GEOFRONT local,
+SchedExt Manager,org.cachyos.scx-manager,GEOFRONT local,
+Meld,org.gnome.Meld | meld,GEOFRONT local,
+KMail Import Wizard,kontact-import-wizard,GEOFRONT local,
+Filelight,filelight | org.kde.filelight,GEOFRONT local,
+Haruna,haruna | org.kde.haruna,GEOFRONT local,
+KCalc,accessories-calculator | org.kde.kcalc | kcalc,GEOFRONT local,
+KDE Information Center,hwinfo | org.kde.kinfocenter,GEOFRONT local,
+KMenuEdit,kmenuedit | org.kde.kmenuedit,GEOFRONT local,
+KOrganizer,korganizer | org.kde.korganizer,GEOFRONT local,
+KWalletManager,kwalletmanager | org.kde.kwalletmanager,GEOFRONT local,
+KWrite,kwrite | org.kde.kwrite,GEOFRONT local,
+KDE Partition Manager,partitionmanager | org.kde.partitionmanager,GEOFRONT local,
+Plasma System Monitor,utilities-system-monitor | org.kde.plasma-systemmonitor,GEOFRONT local,
+Emoji Selector,preferences-desktop-emoticons | org.kde.plasma.emojier,GEOFRONT local,
+PulseAudio Volume Control,org.pulseaudio.pavucontrol | pavucontrol,GEOFRONT local,
+Protontricks,protontricks | com.github.Matoking.protontricks | wine,GEOFRONT local,
+Qt D-Bus Viewer,qdbusviewer,GEOFRONT local,
+Qt V4L2 Test,qv4l2,GEOFRONT local,
+Qt V4L2 Capture,qvidcap,GEOFRONT local,
+Printer Configuration,printer | system-config-printer,GEOFRONT local,
+Vim,gvim | vim,GEOFRONT local,
+Vulkan Cube,vkcube,GEOFRONT local,
+Vulkan Cube PP,vkcubepp,GEOFRONT local,
+Winetricks,winetricks,GEOFRONT local,
+Google Chrome,google-chrome | google-chrome-stable | com.google.Chrome,Catálogo Linux,yes
+Chromium,chromium | chromium-browser | org.chromium.Chromium,Catálogo Linux,yes
+Brave,brave-browser | brave | com.brave.Browser,Catálogo Linux,yes
+Microsoft Edge,microsoft-edge | microsoft-edge-stable | com.microsoft.Edge,Catálogo Linux,yes
+Vivaldi,vivaldi | vivaldi-stable | com.vivaldi.Vivaldi,Catálogo Linux,yes
+Opera,opera | com.opera.Opera,Catálogo Linux,yes
+Tor Browser,torbrowser | tor-browser | torbrowser-launcher | org.torproject.torbrowser-launcher,Catálogo Linux,yes
+Thunderbird,thunderbird | org.mozilla.thunderbird,Catálogo Linux,yes
+Evolution,evolution | org.gnome.Evolution,Catálogo Linux,yes
+Signal,signal-desktop | org.signal.Signal,Catálogo Linux,yes
+Element,element-desktop | im.riot.Riot | io.element.Element,Catálogo Linux,yes
+Slack,slack | com.slack.Slack,Catálogo Linux,yes
+Zoom,zoom | us.zoom.Zoom,Catálogo Linux,yes
+Teams for Linux,teams-for-linux | com.github.IsmaelMartinez.teams_for_linux,Catálogo Linux,yes
+Whatsie,com.ktechpit.whatsie | whatsie | com.rtosta.zapzap | zapzap,Catálogo Linux,yes
+Tuta Mail,tutanota-desktop | tuta | com.tutanota.Tutanota,Catálogo Linux,yes
+Obsidian,obsidian | md.obsidian.Obsidian,Catálogo Linux,yes
+Joplin,joplin | net.cozic.joplin_desktop,Catálogo Linux,yes
+ONLYOFFICE,onlyoffice-desktopeditors | org.onlyoffice.desktopeditors,Catálogo Linux,yes
+Calibre,calibre | com.calibre_ebook.calibre,Catálogo Linux,yes
+Zotero,zotero | org.zotero.Zotero,Catálogo Linux,yes
+KeePassXC,keepassxc | org.keepassxc.KeePassXC,Catálogo Linux,yes
+Proton Authenticator,proton-authenticator | ch.proton.authenticator,Catálogo Linux,yes
+Crow Translate,crow-translate | org.kde.CrowTranslate | io.crow_translate.CrowTranslate,Catálogo Linux,yes
+GIMP,gimp | gimp-2.10 | org.gimp.GIMP,Catálogo Linux,yes
+Inkscape,inkscape | org.inkscape.Inkscape,Catálogo Linux,yes
+Blender,blender | org.blender.Blender,Catálogo Linux,yes
+darktable,darktable | org.darktable.Darktable,Catálogo Linux,yes
+RawTherapee,rawtherapee | com.rawtherapee.RawTherapee,Catálogo Linux,yes
+digiKam,digikam | org.kde.digikam,Catálogo Linux,yes
+Audacity,audacity | org.audacityteam.Audacity,Catálogo Linux,yes
+Ardour,ardour | org.ardour.Ardour,Catálogo Linux,yes
+Spotify,spotify | com.spotify.Client,Catálogo Linux,yes
+Strawberry,strawberry | org.strawberrymusicplayer.strawberry,Catálogo Linux,yes
+Elisa,elisa | org.kde.elisa,Catálogo Linux,yes
+HandBrake,ghb | handbrake | fr.handbrake.ghb,Catálogo Linux,yes
+Shotcut,shotcut | org.shotcut.Shotcut,Catálogo Linux,yes
+OpenShot,openshot-qt | org.openshot.OpenShot,Catálogo Linux,yes
+SMPlayer,smplayer | info.smplayer.SMPlayer,Catálogo Linux,yes
+Celluloid,celluloid | io.github.celluloid_player.Celluloid,Catálogo Linux,yes
+Kodi,kodi | tv.kodi.Kodi,Catálogo Linux,yes
+Plex,plex-desktop | tv.plex.PlexDesktop | plexamp | com.plexamp.Plexamp,Catálogo Linux,yes
+qBittorrent,qbittorrent | org.qbittorrent.qBittorrent,Catálogo Linux,yes
+Deluge,deluge | org.deluge_torrent.deluge,Catálogo Linux,yes
+FileZilla,filezilla | org.filezillaproject.Filezilla,Catálogo Linux,yes
+LocalSend,localsend | localsend_app | org.localsend.localsend_app,Catálogo Linux,yes
+Syncthing,syncthing | me.kozec.syncthingtk | net.syncthing.Syncthing,Catálogo Linux,yes
+Nextcloud,nextcloud | com.nextcloud.desktopclient.nextcloud,Catálogo Linux,yes
+Remmina,remmina | org.remmina.Remmina,Catálogo Linux,yes
+Tailscale,tailscale | com.tailscale.Tailscale,Catálogo Linux,yes
+Mullvad VPN,mullvad-vpn | net.mullvad.MullvadVPN,Catálogo Linux,yes
+Proton Pass,proton-pass | com.proton.PassDesktop,Catálogo Linux,yes
+Visual Studio Code,code | visual-studio-code | com.visualstudio.code,Catálogo Linux,yes
+VSCodium,codium | com.vscodium.codium,Catálogo Linux,yes
+IntelliJ IDEA,idea | intellij-idea-community | com.jetbrains.IntelliJ-IDEA-Community,Catálogo Linux,yes
+PyCharm,pycharm | pycharm-community | com.jetbrains.PyCharm-Community,Catálogo Linux,yes
+Geany,geany | org.geany.Geany,Catálogo Linux,yes
+Neovim,nvim | neovim | io.neovim.nvim,Catálogo Linux,yes
+Sublime Text,sublime-text | com.sublimetext.three,Catálogo Linux,yes
+GitKraken,gitkraken | com.axosoft.GitKraken,Catálogo Linux,yes
+GitHub Desktop,github-desktop | io.github.shiftey.Desktop,Catálogo Linux,yes
+Docker Desktop,docker-desktop | com.docker.docker-desktop,Catálogo Linux,yes
+DBeaver,dbeaver | io.dbeaver.DBeaverCommunity,Catálogo Linux,yes
+Postman,postman | com.getpostman.Postman,Catálogo Linux,yes
+Virtual Machine Manager,virt-manager | org.virt_manager.virt-manager,Catálogo Linux,yes
+VirtualBox,virtualbox | org.virtualbox.VirtualBox,Catálogo Linux,yes
+Bottles,bottles | com.usebottles.bottles,Catálogo Linux,yes
+Discover,plasma-discover | org.kde.discover | discover,Catálogo Linux,yes
+Bazaar,io.github.kolunmi.Bazaar | bazaar,Catálogo Linux,yes
+Flatseal,com.github.tchx84.Flatseal | flatseal,Catálogo Linux,yes
+Mission Center,io.missioncenter.MissionCenter | missioncenter,Catálogo Linux,yes
+GParted,gparted | org.gnome.GParted,Catálogo Linux,yes
+Timeshift,timeshift | io.github.linuxmint.Timeshift,Catálogo Linux,yes
+Flameshot,flameshot | org.flameshot.Flameshot,Catálogo Linux,yes
+GNOME Disks,gnome-disks | org.gnome.DiskUtility,Catálogo Linux,yes
+Files (Nautilus),nautilus | org.gnome.Nautilus,Catálogo Linux,yes
+Thunar,thunar | org.xfce.Thunar,Catálogo Linux,yes
+Nemo,nemo | org.cinnamon.Nemo,Catálogo Linux,yes
+Kitty,kitty | net.kovidgoyal.kitty,Catálogo Linux,yes
+GNOME Terminal,gnome-terminal | org.gnome.Terminal,Catálogo Linux,yes
+Yakuake,yakuake | org.kde.yakuake,Catálogo Linux,yes
+Foliate,foliate | com.github.johnfactotum.Foliate,Catálogo Linux,yes
+FreeCAD,freecad | org.freecad.FreeCAD,Catálogo Linux,yes
+QGIS,qgis | org.qgis.qgis,Catálogo Linux,yes
+PrusaSlicer,prusaslicer | com.prusa3d.PrusaSlicer,Catálogo Linux,yes
+OpenRGB,openrgb | org.openrgb.OpenRGB,Catálogo Linux,yes
+Moonlight,moonlight | com.moonlight_stream.Moonlight,Catálogo Linux,yes
+Sunshine,sunshine | dev.lizardbyte.app.Sunshine,Catálogo Linux,yes
+Free Download Manager,freedownloadmanager | org.freedownloadmanager.FDM,Catálogo Linux,yes
+GNOME Software,gnome-software | org.gnome.Software,Catálogo Linux,yes
+Immich,immich | app.immich.Immich,Catálogo Linux,yes
+Komga,komga,Catálogo Linux,yes

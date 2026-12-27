@@ -1,0 +1,27 @@
+name: Icon request / Solicitud de icono
+description: Suggest an application or missing icon / Propón un icono
+title: "[Icon request] "
+labels: []
+body:
+  - type: input
+    id: app
+    attributes:
+      label: Application name / Nombre
+      placeholder: Example / Ejemplo
+    validations:
+      required: true
+  - type: input
+    id: icon
+    attributes:
+      label: Desktop Icon identifier / Identificador Icon=
+      description: Do not include personal filesystem paths / No incluyas rutas personales.
+    validations:
+      required: true
+  - type: input
+    id: install
+    attributes:
+      label: Distribution and installation method / Distribución e instalación
+  - type: textarea
+    id: details
+    attributes:
+      label: Official app URL and details / URL oficial y detalles

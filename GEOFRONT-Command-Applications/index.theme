@@ -1,0 +1,14 @@
+[Icon Theme]
+Name=GEOFRONT Command - Applications
+Name[es]=GEOFRONT Command - Aplicaciones
+Comment=Application icons only, dark desktop
+Inherits=breeze-dark,breeze,hicolor
+Directories=scalable/apps
+Example=org.kde.dolphin
+
+[scalable/apps]
+Size=48
+MinSize=16
+MaxSize=512
+Type=Scalable
+Context=Applications
